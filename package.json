@@ -40,7 +40,7 @@
     "typescript": "4.9.5"
   },
   "dependencies": {
-    "config": "^3.3.3",
+    "config": "^5.0.0",
     "mongodb": "^3.6.3"
   }
 }
